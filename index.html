@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>машинка</title>
+    <style>
+        body{
+            padding: 0;
+            margin: 0;
+        }
+        @keyframes mashinka {
+            from{
+                transform: translateX(0);
+            }
+            to {
+                
+                transform: translateX(calc(100vw - 200px - 50px));
+            }
+        }
+        .teloMashin{
+            position: absolute;
+            width: 200px;
+            height: 100px;
+            background-color: rgb(255, 0, 0);
+            border-radius: 15px;
+            top: 50%;
+            animation: mashinka;
+            animation-duration: 5s;
+            animation-timing-function: ease-in;
+            animation-fill-mode: forwards;
+        }
+        .koleso1, .koleso2 {
+            width: 45px;
+            height: 45px;
+            border-radius: 45px;
+            background-color: black;
+            position: absolute;
+            top: 60%;
+            animation: mashinka;
+            animation-duration: 5s;
+            animation-timing-function: ease-in;
+            animation-fill-mode: forwards;
+        }
+        .koleso2{
+            left: 155px;
+        }
+        .okno1, .okno2, .okno3, .okno4 {
+            width: 45px;
+            height: 45px;
+            position: absolute;
+            background-color: rgb(170, 255, 255);
+            top: 51%;
+            left: 0.5%;
+            border-radius: 10px;
+            border: 1px solid black;
+            animation: mashinka;
+            animation-duration: 5s;
+            animation-timing-function: ease-in;
+            animation-fill-mode: forwards;
+        }
+        .okno2{
+            left: 152px;
+        }
+        .okno3{
+            left: 56px;
+        }
+        .okno4{
+            left: 104px;
+        }
+        .sky{
+            position: fixed;
+            width: 100%;
+            height: 500px;
+            background-color: aqua;
+        }
+        .sonne{ 
+            position: fixed;
+            top: -5%;
+            left: 95%;
+            width: 150px;
+            height: 150px;
+            background-color: rgb(255, 230, 0);
+            border-radius: 150px;
+        }
+        .land {
+            width: 100%;
+            height: 400px;
+            background-color: rgb(91, 182, 0);
+            position: fixed;
+            top: 60%;
+        }
+        @keyframes derevo {
+            from { transform: translateX(0)}
+            to{transform:translateX(-1000px)}
+        }
+        .stvol{
+            width: 20px;
+            height: 200px;
+            background-color: rgb(70, 47, 25);
+            position: fixed;
+            top: 280px;
+            left: 530px;
+            border-radius: 0 0 10px 10px;
+            animation: derevo;
+            animation-duration: 5s;
+            animation-timing-function: ease-in;
+            animation-fill-mode: forwards;
+        }
+        .shapka1 {
+            width: 100px;
+            height: 100px;
+            background-color: rgb(0, 114, 42);
+            border-radius: 100px;
+            position: fixed;
+            top: 300px;
+            left: 530px;
+            animation: derevo;
+            animation-duration: 5s;
+            animation-timing-function: ease-in;
+            animation-fill-mode: forwards;
+        }
+        .shapka2 {
+            width: 100px;
+            height: 100px;
+            background-color: rgb(0, 114, 42);
+            border-radius: 100px;
+            position: fixed;
+            top: 300px;
+            left: 440px;
+            animation: derevo;
+            animation-duration: 5s;
+            animation-timing-function: ease-in;
+            animation-fill-mode: forwards;
+        }
+        .shapka3 {
+            width: 150px;
+            height: 150px;
+            background-color: rgb(0, 114, 42);
+            border-radius: 150px;
+            position: fixed;
+            top: 200px;
+            left: 460px;
+            animation: derevo;
+            animation-duration: 5s;
+            animation-timing-function: ease-in;
+            animation-fill-mode: forwards;
+        }
+        .stvol1{
+            width: 20px;
+            height: 200px;
+            background-color: rgb(70, 47, 25);
+            position: fixed;
+            top: 280px;
+            left: 880px;
+            border-radius: 0 0 10px 10px;
+            animation: derevo;
+            animation-duration: 5s;
+            animation-timing-function: ease-in;
+            animation-fill-mode: forwards;
+        }
+        .shapka4 {
+            width: 100px;
+            height: 100px;
+            background-color: rgb(0, 114, 42);
+            border-radius: 100px;
+            position: fixed;
+            top: 300px;
+            left: 880px;
+            animation: derevo;
+            animation-duration: 5s;
+            animation-timing-function: ease-in;
+            animation-fill-mode: forwards;
+        }
+        .shapka5 {
+            width: 100px;
+            height: 100px;
+            background-color: rgb(0, 114, 42);
+            border-radius: 100px;
+            position: fixed;
+            top: 300px;
+            left: 800px;
+            animation: derevo;
+            animation-duration: 5s;
+            animation-timing-function: ease-in;
+            animation-fill-mode: forwards;
+        }
+        .shapka6 {
+            width: 150px;
+            height: 150px;
+            background-color: rgb(0, 114, 42);
+            border-radius: 150px;
+            position: fixed;
+            top: 200px;
+            left: 810px;
+            animation: derevo;
+            animation-duration: 5s;
+            animation-timing-function: ease-in;
+            animation-fill-mode: forwards;
+        }
+        .stvol2{
+            width: 20px;
+            height: 200px;
+            background-color: rgb(70, 47, 25);
+            position: fixed;
+            top: 280px;
+            left: 1280px;
+            border-radius: 0 0 10px 10px;
+            animation: derevo;
+            animation-duration: 5s;
+            animation-timing-function: ease-in;
+            animation-fill-mode: forwards;
+        }
+        .shapka7 {
+            width: 100px;
+            height: 100px;
+            background-color: rgb(0, 114, 42);
+            border-radius: 100px;
+            position: fixed;
+            top: 300px;
+            left: 1280px;
+            animation: derevo;
+            animation-duration: 5s;
+            animation-timing-function: ease-in;
+            animation-fill-mode: forwards;
+        }
+        .shapka8 {
+            width: 100px;
+            height: 100px;
+            background-color: rgb(0, 114, 42);
+            border-radius: 100px;
+            position: fixed;
+            top: 300px;
+            left: 1200px;
+            animation: derevo;
+            animation-duration: 5s;
+            animation-timing-function: ease-in;
+            animation-fill-mode: forwards;
+        }
+        .shapka9 {
+            width: 150px;
+            height: 150px;
+            background-color: rgb(0, 114, 42);
+            border-radius: 150px;
+            position: fixed;
+            top: 200px;
+            left: 1210px;
+            animation: derevo;
+            animation-duration: 5s;
+            animation-timing-function: ease-in;
+            animation-fill-mode: forwards;
+        }
+    </style>
+</head>
+<body>
+    <div class="sky">
+        <div class="sonne"></div>    
+        <div class="land"></div>    
+    </div>
+    <div>
+        <div class="stvol"></div>
+        <div class="shapka1"></div>
+        <div class="shapka2"></div>
+        <div class="shapka3"></div>
+    </div>
+    <div>
+        <div class="stvol1"></div>
+        <div class="shapka4"></div>
+        <div class="shapka5"></div>
+        <div class="shapka6"></div>
+    </div>
+    <div>
+        <div class="stvol2"></div>
+        <div class="shapka7"></div>
+        <div class="shapka8"></div>
+        <div class="shapka9"></div>
+    </div>
+    <div class="mashinka">
+        <div class="teloMashin"></div>
+        <div class="koleso1"></div>
+        <div class="koleso2"></div>
+        <div class="okno1"></div>
+        <div class="okno2"></div>
+        <div class="okno3"></div>
+        <div class="okno4"></div>
+    </div>
+</body>
+</html>
